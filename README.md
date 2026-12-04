@@ -1,59 +1,58 @@
-# SALES-INSIGHTS
-A computer hardware business is facing challenges in dynamically changing market. Sales director decides to invest in data analysis project and he would like to build power BI dashboard that can give him real time sales insights. "
- 
-  solution: "This project cleans raw sales data and delivers real-time insights through interactive dashboards."
+# Sales Insights Dashboard (Power BI + SQL)
 
- The impact: "Helps managers make data-driven decisions on inventory, pricing, and promotions."
+> **Project type:** practice / portfolio case study built on a provided business scenario and dataset for a computer hardware company. It is not client work.
 
-# OBJECTIVES:
-Provide real-time visibility into sales performance.
+## Business problem
 
-Identify top-selling products and top customers by revenue.
+A computer hardware business is selling in a fast-changing market. The sales director wants a clear, interactive view of sales performance so that inventory, pricing and promotion decisions are based on data instead of guesswork.
 
-Track regional trends and customer behavior by years
+## What I did
 
-Support agile decision-making in a dynamic market.
+1. **Explored and cleaned the data in SQL.** Queried the tables to find missing values, duplicates and other errors, then removed duplicates and handled missing values.
+2. **Standardized currency.** Added a normalized amount column so revenue in different currencies can be compared on one scale.
+3. **Built an interactive Power BI dashboard** on the cleaned data.
 
-# FEATURES
-Interactive sales dashboard (Power BI )
+## Dashboard
 
-Top 5 products and top 5 customers in relation to revenue.
+![Dashboard overview](Screenshots/dashboard-overview.png)
 
-Trend analysis and performance metrics by years.
-# PROJECT FILES
-https://github.com/NjorogeMuthondu/SALES-INSIGHTS/blob/main/Screenshot%202025-11-01%20142628.png
+![Top customer filter](Screenshots/dashboard-top-customer-filter.png)
 
-https://github.com/NjorogeMuthondu/SALES-INSIGHTS/blob/main/Screenshot%202025-11-01%20142723.png
+The dashboard covers:
 
-https://github.com/NjorogeMuthondu/SALES-INSIGHTS/blob/main/db_dump.sql
-# DATA CLEANING PROCESS:
-I used SQL to query data which helped in noticing the missing values, duplicates and many other errors in the tables
+- Revenue by market
+- Sales quantity by market
+- Top 5 products by revenue
+- Top 5 customers by revenue
+- Revenue trends by year
 
-Removed duplicates and handled missing values
+## Key findings
 
-Standardized currency .
+> Fill these in from your dashboard before sharing this repo. Recruiters look for specific numbers.
 
-Added a normalized amount column that harmonizes all the types of currencies involved.
+- Highest-revenue market: **[add market and revenue]**
+- Top product by revenue: **[add product]**
+- Top customer by revenue: **[add customer and share of total revenue]**
+- Year-on-year trend: **[add what changed and by how much]**
 
-# BOARD WALKTHROUGH
-Revenue by markets
+## Repository contents
 
-Sales quantity by markets
+| File | Description |
+| --- | --- |
+| `sales insight interactive dashboard.pbix` | The Power BI dashboard (open in Power BI Desktop) |
+| `db_dump.sql` | SQL dump of the source database |
+| `Screenshots/` | Images of the finished dashboard |
 
-Top five products by revenue
+## How to explore it
 
-Top five customers revenue
+1. Restore `db_dump.sql` into a SQL database (optional, only needed to re-run the queries).
+2. Open the `.pbix` file in Power BI Desktop and use the filters to switch between markets, customers and years.
 
-# TECHNOLOGIES USED
-### Power BI
+## Tools
 
-### SQL 
+Power BI, SQL, Git/GitHub
 
-### Git for version control
-# BUSINESS IMPACT
-Reduced reporting time from hours to minutes
+## Limitations and next steps
 
-Enabled proactive inventory decisions
-
-Improved visibility into sales trends and customer preferences
-
+- The dashboard runs on a static database dump, so it is not a live, real-time feed.
+- Next: add the cleaning queries as a separate `.sql` file and a short written summary of the recommendations for the sales director.
